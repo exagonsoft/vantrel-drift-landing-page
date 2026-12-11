@@ -26,7 +26,6 @@ const CAT_LABEL: Record<GalleryItem["cat"], string> = {
 export default function Gallery() {
   const [filter, setFilter] = useState<FilterId>("all");
   const [lightbox, setLightbox] = useState<number | null>(null);
-  const [trailerNote, setTrailerNote] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   const items = useMemo(
@@ -113,12 +112,12 @@ export default function Gallery() {
               loop
               playsInline
               preload="metadata"
-              className="h-full w-full object-cover transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+              className="h-full w-full object-cover transition-transform duration-1600 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
             />
 
             <div
               aria-hidden
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-abyss/90 via-abyss/20 to-abyss/40"
+              className="pointer-events-none absolute inset-0 bg-linear-to-t from-abyss/90 via-abyss/20 to-abyss/40"
             />
           </div>
         </motion.div>

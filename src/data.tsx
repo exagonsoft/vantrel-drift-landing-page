@@ -1,6 +1,16 @@
 import type { FC, SVGProps } from "react";
 
 /* ------------------------------------------------------------------ */
+/*  Distribution                                                       */
+/* ------------------------------------------------------------------ */
+/**
+ * itch.io is the exclusive distribution channel (desktop Unity build).
+ * TODO: replace with the direct game-page URL once it is shared —
+ * the search link below is functional in the meantime.
+ */
+export const ITCHIO_URL = "https://itch.io/search?q=vantrel%20drift";
+
+/* ------------------------------------------------------------------ */
 /*  Navigation                                                         */
 /* ------------------------------------------------------------------ */
 export const NAV_LINKS = [
@@ -26,6 +36,7 @@ export const SEC_COLOR: Record<SecLevel, string> = {
 };
 
 export const TICKER: { label: string; sec: SecLevel }[] = [
+  { label: "VANTREL DRIFT — BUILD LIVE ON ITCH.IO", sec: "SECURED" },
   { label: "HALCYON PRIME — SEC 0.96", sec: "SECURED" },
   { label: "VANTOR GATE — SEC 0.84", sec: "SECURED" },
   { label: "AURELIA STATION — SEC 0.91", sec: "SECURED" },
@@ -426,8 +437,10 @@ export const GALLERY: GalleryItem[] = [
 /* ------------------------------------------------------------------ */
 export const DEV_ROWS = [
   { label: "CURRENT STATUS", value: "IN DEVELOPMENT", tone: "amber" },
-  { label: "PLATFORM", value: "WINDOWS PC", tone: "cyan" },
+  { label: "PLATFORM", value: "WINDOWS PC — DESKTOP", tone: "cyan" },
+  { label: "ENGINE", value: "UNITY", tone: "cyan" },
   { label: "GENRE", value: "SINGLE-PLAYER SPACE RPG", tone: "cyan" },
   { label: "DEVELOPER", value: "EXAGONSOFT", tone: "cyan" },
+  { label: "DISTRIBUTION", value: "ITCH.IO — EXCLUSIVE", tone: "amber" },
   { label: "TARGET RELEASE", value: "Q4 2027", tone: "amber" },
 ];

@@ -2,7 +2,7 @@
 
 import type { MouseEvent } from "react";
 import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
-import { SEC_COLOR, TICKER } from "../data";
+import { ITCHIO_URL, SEC_COLOR, TICKER } from "../data";
 import { Cta } from "./ui";
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -133,6 +133,15 @@ export default function Hero() {
           >
             <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-amberx animate-pulsedot" />
             IN DEVELOPMENT&nbsp;&nbsp;•&nbsp;&nbsp;PC&nbsp;&nbsp;•&nbsp;&nbsp;TARGET 2027
+            <span aria-hidden className="text-line">|</span>
+            <a
+              href={ITCHIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-glow underline decoration-glow/40 underline-offset-4 transition-colors duration-300 hover:text-[#8df0fa] hover:decoration-[#8df0fa]"
+            >
+              GET THE BUILD ON ITCH.IO&nbsp;↗
+            </a>
           </motion.div>
         </div>
       </motion.div>
