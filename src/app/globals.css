@@ -1,0 +1,2 @@
+/* Next.js global stylesheet — single source of truth stays in src/index.css */
+@import "../index.css";
